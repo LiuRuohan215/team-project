@@ -6,10 +6,10 @@ Thanks for contributing to the Task Manager project.
 
 | Member    | Primary area          |
 |-----------|-----------------------|
-| 杜钰霏 | Database & data model |
-| 关童心     | Backend API           |
-| 邓涵萌 | Frontend kanban       |
-| 刘偌晗 | QA, tests & docs      |
+| 杜钰霏    | Database & data model |
+| 关童心    | Backend API           |
+| 邓涵萌    | Frontend kanban       |
+| 刘偌晗    | QA, tests & docs      |
 
 ## Git conventions
 

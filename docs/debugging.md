@@ -86,7 +86,7 @@ task.assignee_id = assignee_id
 ### Verification
 
 ```bash
-make test        # 21 tests pass
+make test        # 30 tests pass
 curl -X PUT http://127.0.0.1:5000/api/tasks/5 \
      -H "Content-Type: application/json" -d '{"assignee_id": 2}'
 # -> 200 with "assignee": {"username": "ashore268"}

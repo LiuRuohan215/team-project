@@ -78,10 +78,10 @@ task-manager/
 
 | Member      | Role                    | Responsibility                            |
 |-------------|-------------------------|-------------------------------------------|
-| 杜钰霏   | Database & data model   | SQLite schema, SQLAlchemy models, seed    |
-| 关童心       | Backend API & task flow | Flask app, task CRUD, status transitions  |
-| 邓涵萌   | Frontend kanban board   | Vue.js board UI, drag & drop, modals      |
-| 刘偌晗   | Collaboration & QA      | comments API, pytest suite, documentation |
+| 杜钰霏      | Database & data model   | SQLite schema, SQLAlchemy models, seed    |
+| 关童心      | Backend API & task flow | Flask app, task CRUD, status transitions  |
+| 邓涵萌      | Frontend kanban board   | Vue.js board UI, drag & drop, modals      |
+| 刘偌晗      | Collaboration & QA      | comments API, pytest suite, documentation |
 
 See `docs/workflow.md` for the sprint history.
 

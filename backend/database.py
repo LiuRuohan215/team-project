@@ -1,6 +1,6 @@
 """SQLite database initialisation and seed data.
 
-Authored by: 杜钰霏 (database & data model owner)
+Authored by: 杜钰霏 (database & project setup owner)
 Module: M01 - data layer design
 """
 
@@ -34,10 +34,10 @@ def _seed_users():
 
 
 def _seed_tasks():
-    zhang = User.query.filter_by(username="dianadyf").first()
-    li = User.query.filter_by(username="ashore268").first()
-    wang = User.query.filter_by(username="recall-dhm").first()
-    zhao = User.query.filter_by(username="liuruohan215").first()
+    du = User.query.filter_by(username="dianadyf").first()
+    guan = User.query.filter_by(username="ashore268").first()
+    deng = User.query.filter_by(username="recall-dhm").first()
+    liu = User.query.filter_by(username="liuruohan215").first()
 
     tasks = [
         Task(
@@ -45,7 +45,7 @@ def _seed_tasks():
             description="Create SQLAlchemy models for User, Task and Comment.",
             status="done",
             priority="high",
-            assignee_id=zhang.id,
+            assignee_id=du.id,
             due_date=_date("2026-11-28"),
         ),
         Task(
@@ -53,7 +53,7 @@ def _seed_tasks():
             description="Implement Flask routes for create / read / update / delete tasks.",
             status="done",
             priority="high",
-            assignee_id=li.id,
+            assignee_id=guan.id,
             due_date=_date("2026-11-29"),
         ),
         Task(
@@ -61,7 +61,7 @@ def _seed_tasks():
             description="Vue.js three-column board with drag & drop between columns.",
             status="in_progress",
             priority="high",
-            assignee_id=wang.id,
+            assignee_id=deng.id,
             due_date=_date("2026-11-30"),
         ),
         Task(
@@ -69,7 +69,7 @@ def _seed_tasks():
             description="Cover task workflow and comment workflow with pytest.",
             status="in_progress",
             priority="medium",
-            assignee_id=zhao.id,
+            assignee_id=liu.id,
             due_date=_date("2026-11-30"),
         ),
         Task(
@@ -77,15 +77,15 @@ def _seed_tasks():
             description="README, architecture, workflow and API docs.",
             status="todo",
             priority="medium",
-            assignee_id=zhang.id,
-            due_date=_date("2026-11-30"),
+            assignee_id=du.id,
+            due_date=_date("2026-12-01"),
         ),
         Task(
             title="Final demo rehearsal",
             description="Prepare live demo and fix any remaining UI issues.",
             status="todo",
             priority="low",
-            assignee_id=wang.id,
+            assignee_id=deng.id,
             due_date=_date("2026-12-02"),
         ),
     ]
@@ -96,17 +96,17 @@ def _seed_tasks():
         [
             Comment(
                 task_id=tasks[0].id,
-                author_id=li.id,
+                author_id=guan.id,
                 body="Schema looks good, comments table is enough for now.",
             ),
             Comment(
                 task_id=tasks[0].id,
-                author_id=zhang.id,
+                author_id=du.id,
                 body="Thanks, will add indexes before release.",
             ),
             Comment(
                 task_id=tasks[2].id,
-                author_id=wang.id,
+                author_id=deng.id,
                 body="Board layout done, starting drag & drop today.",
             ),
         ]

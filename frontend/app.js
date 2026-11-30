@@ -34,7 +34,7 @@ function demoSeedTasks() {
     { id: 2, title: "开发任务 CRUD 接口", description: "实现任务创建 / 查询 / 更新 / 删除的 Flask 接口。", status: "done", priority: "high", due_date: "2026-11-29", assignee_id: 2, assignee: DEMO_USERS[1], comment_count: 1 },
     { id: 3, title: "开发看板界面", description: "Vue.js 三列看板，支持任务卡片拖拽。", status: "in_progress", priority: "high", due_date: "2026-11-30", assignee_id: 3, assignee: DEMO_USERS[2], comment_count: 1 },
     { id: 4, title: "编写接口集成测试", description: "用 pytest 覆盖任务流程与评论流程。", status: "in_progress", priority: "medium", due_date: "2026-11-30", assignee_id: 4, assignee: DEMO_USERS[3], comment_count: 0 },
-    { id: 5, title: "编写项目文档", description: "README、架构设计、工作流与接口文档。", status: "todo", priority: "medium", due_date: "2026-11-30", assignee_id: 1, assignee: DEMO_USERS[0], comment_count: 0 },
+    { id: 5, title: "编写项目文档", description: "README、架构设计、工作流与接口文档。", status: "todo", priority: "medium", due_date: "2026-12-01", assignee_id: 1, assignee: DEMO_USERS[0], comment_count: 0 },
     { id: 6, title: "演示彩排", description: "准备现场演示并修复剩余的界面问题。", status: "todo", priority: "low", due_date: "2026-12-02", assignee_id: 3, assignee: DEMO_USERS[2], comment_count: 0 },
   ];
 }
